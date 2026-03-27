@@ -156,7 +156,7 @@ ba_voices/
 │   ├── 90627_jp_000_标题.wav       # 日文语音
 │   └── 90627_cn_000_标题.wav       # 中文语音
 ├── training_data.json              # JSON格式训练数据
-├── training_data.txt               # FishSpeech格式训练数据
+├── training_data.txt               # 训练数据
 └── metadata.json                   # 元数据（角色信息等）
 ```
 
